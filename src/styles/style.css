@@ -3707,3 +3707,39 @@ iframe:focus-visible,
   color: #52655D;
   margin: 0;
 }
+
+/* About page: rich note + example cards */
+.about-note-rich { padding: 28px 32px; }
+.about-note-kicker {
+  font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--orange-text); margin-bottom: 14px;
+}
+.about-note-points { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.about-note-points li { font-size: 15px; line-height: 1.75; color: #4E6159; padding-left: 16px; position: relative; }
+.about-note-points li::before { content: ''; position: absolute; left: 0; top: 0.7em; width: 6px; height: 6px; border-radius: 50%; background: var(--orange); }
+.about-note-points strong { color: var(--green); }
+.about-examples { margin-top: 56px; }
+.about-examples-header { margin-bottom: 28px; }
+.about-examples-heading { font-size: clamp(24px, 3vw, 34px); line-height: 1.2; margin-top: 6px; }
+.about-example-cards { align-items: stretch; }
+.about-example-card {
+  background: #fff; border: 1px solid #DFE8E3; border-radius: 4px; padding: 28px;
+}
+.about-example-tag {
+  display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--orange-text); margin-bottom: 10px;
+}
+.about-example-card h4 { font-size: 22px; color: var(--green); margin-bottom: 16px; line-height: 1.25; }
+.about-example-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.about-example-list li { font-size: 14px; line-height: 1.7; color: #4E6159; padding-left: 16px; position: relative; }
+.about-example-list li::before { content: ''; position: absolute; left: 0; top: 0.65em; width: 6px; height: 6px; border-radius: 50%; background: #8FB7A4; }
+.about-example-list strong { color: var(--green); }
+.about-checklist li::before { background: var(--orange); }
+.about-example-note { margin-top: 18px; font-size: 13px; line-height: 1.7; color: #5E7068; padding-top: 14px; border-top: 1px dashed #D7E5DE; font-style: italic; }
+.about-mini-case p { font-size: 14px; line-height: 1.75; color: #4E6159; margin: 0 0 10px; }
+.about-mini-case p:last-child { margin-bottom: 0; }
+.about-mini-case strong { color: var(--green); }
+.about-mini-case-type {
+  font-size: 11px !important; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--orange-text) !important; margin-bottom: 14px !important;
+}
