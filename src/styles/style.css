@@ -3743,3 +3743,11 @@ iframe:focus-visible,
   font-size: 11px !important; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
   color: var(--orange-text) !important; margin-bottom: 14px !important;
 }
+
+.about-case-title { font-size: 22px; color: var(--green); margin: 4px 0 14px; line-height: 1.25; }
+.about-case-line { font-size: 15px; line-height: 1.75; color: #4E6159; margin: 0 0 10px; max-width: 78ch; }
+.about-case-line strong { color: var(--green); }
+.about-case-example .about-example-note { margin-top: 14px; }
+
+.about-fact-story { margin-top: 18px; padding-top: 18px; border-top: 1px solid #DCE8E2; }
+.about-fact-story p { font-size: 14px; line-height: 1.75; color: #4E6159; margin: 8px 0 0; }
