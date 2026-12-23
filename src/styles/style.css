@@ -3674,3 +3674,36 @@ iframe:focus-visible,
   .why-section, .work-section, .faq-section { padding: 80px 0; }
   .work-card-visual { min-height: 200px; }
 }
+
+/* Example boxes */
+.example-box {
+  margin-top: 20px;
+  padding: 16px 18px;
+  background: #F6FAF8;
+  border: 1px solid #DCE8E2;
+  border-left: 3px solid var(--orange);
+  border-radius: 4px;
+}
+.example-label {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--orange-text);
+  margin-bottom: 8px;
+}
+.example-title {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--green);
+  margin: 0 0 6px;
+  line-height: 1.35;
+}
+.example-box p:last-child {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #52655D;
+  margin: 0;
+}
