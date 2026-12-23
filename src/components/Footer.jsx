@@ -1,15 +1,6 @@
 import { Link } from 'react-router-dom'
 import { nav } from '../data/site.js'
 
-const BrandMark = () => (
-  <svg className="brand-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <path d="M10 14C10 10.6863 12.6863 8 16 8H34" stroke="#F3F8F6" strokeWidth="2.4" strokeLinecap="round"/>
-    <path d="M10 24H30" stroke="#F47A35" strokeWidth="2.4" strokeLinecap="round"/>
-    <path d="M10 34C10 37.3137 12.6863 40 16 40H34" stroke="#7DD4A8" strokeWidth="2.4" strokeLinecap="round"/>
-    <path d="M10 14V34" stroke="#F3F8F6" strokeWidth="2.4" strokeLinecap="round"/>
-  </svg>
-)
-
 export default function Footer() {
   return (
     <footer className="site-footer">
@@ -17,8 +8,7 @@ export default function Footer() {
         <div className="footer-grid">
           <div className="footer-col footer-col-brand">
             <Link className="footer-brand" to="/" aria-label="e2e Cyber Solutions home">
-              <BrandMark />
-              <span className="footer-brand-name">e2e <span>Cyber</span> Solutions</span>
+              <img className="footer-logo" src="/assets/images/e2e-logo.png" alt="e2e Cyber Solutions" width="140" height="40" />
             </Link>
             <p className="footer-about">A digital-first web development, marketing and creative agency based in Birmingham. We build digital experiences that connect, convert and grow.</p>
             <div className="footer-socials" aria-label="Social media">

@@ -1,15 +1,6 @@
 import { Link, NavLink } from 'react-router-dom'
 import MegaMenu from './MegaMenu.jsx'
 
-const BrandMark = () => (
-  <svg className="brand-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <path d="M10 14C10 10.6863 12.6863 8 16 8H34" stroke="#0F3D2E" strokeWidth="2.4" strokeLinecap="round"/>
-    <path d="M10 24H30" stroke="#F26B1D" strokeWidth="2.4" strokeLinecap="round"/>
-    <path d="M10 34C10 37.3137 12.6863 40 16 40H34" stroke="#2FA36B" strokeWidth="2.4" strokeLinecap="round"/>
-    <path d="M10 14V34" stroke="#0F3D2E" strokeWidth="2.4" strokeLinecap="round"/>
-  </svg>
-)
-
 const Caret = () => (
   <svg className="nav-caret" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
     <path d="M2 4L6 8L10 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
@@ -27,8 +18,7 @@ export default function Navbar() {
     <header className="site-header" id="site-header" role="banner">
       <div className="container nav-bar">
         <Link className="brand" to="/" aria-label="e2e Cyber Solutions home">
-          <BrandMark />
-          <span className="brand-name">e2e <span>Cyber</span> Solutions</span>
+          <img className="brand-logo" src="/assets/images/e2e-logo.png" alt="e2e Cyber Solutions" width="140" height="40" />
         </Link>
 
         <nav className="nav-desktop" aria-label="Primary navigation">
