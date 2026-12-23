@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="e2e Cyber Solutions is a digital-first web development, marketing and creative agency in Birmingham, UK. We design, build and grow digital experiences that work.">
+  <title>e2e Cyber Solutions | Web Development, Marketing &amp; Creative Agency in Birmingham</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ==================== HEADER / NAVBAR ==================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="e2e Cyber Solutions home">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+          <path d="M10 14C10 10.6863 12.6863 8 16 8H34" stroke="#0F3D2E" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M10 24H30" stroke="#F26B1D" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M10 34C10 37.3137 12.6863 40 16 40H34" stroke="#2FA36B" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M10 14V34" stroke="#0F3D2E" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">e2e <span>Cyber</span> Solutions</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html" data-nav="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html" data-nav="about.html">About</a>
+          </li>
+          <li class="nav-item has-mega">
+            <a class="nav-link" href="services.html" data-nav="services.html" aria-haspopup="true" aria-expanded="false" id="services-desktop-trigger">
+              Services
+              <svg class="nav-caret" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <path d="M2 4L6 8L10 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <div class="mega-menu" role="menu" aria-labelledby="services-desktop-trigger">
+              <div class="mega-grid">
+                <div class="mega-col">
+                  <p class="mega-heading">Design &amp; Development</p>
+                  <ul class="mega-list">
+                    <li><a class="mega-link" href="web-development.html" role="menuitem">Web Development</a></li>
+                    <li><a class="mega-link" href="web-design.html" role="menuitem">Web Design</a></li>
+                    <li><a class="mega-link" href="mobile-apps.html" role="menuitem">Mobile Apps</a></li>
+                    <li><a class="mega-link" href="ecommerce.html" role="menuitem">Ecommerce</a></li>
+                    <li><a class="mega-link" href="cms.html" role="menuitem">CMS</a></li>
+                    <li><a class="mega-link" href="wordpress.html" role="menuitem">WordPress</a></li>
+                    <li><a class="mega-link" href="website-management.html" role="menuitem">Website Management</a></li>
+                  </ul>
+                </div>
+                <div class="mega-col">
+                  <p class="mega-heading">Digital Marketing</p>
+                  <ul class="mega-list">
+                    <li><a class="mega-link" href="services.html#digital-strategy" role="menuitem">Digital Strategy</a></li>
+                    <li><a class="mega-link" href="services.html#seo" role="menuitem">SEO</a></li>
+                    <li><a class="mega-link" href="services.html#analytics-growth" role="menuitem">Analytics and Growth</a></li>
+                    <li><a class="mega-link" href="services.html#ppc" role="menuitem">PPC</a></li>
+                    <li><a class="mega-link" href="services.html#social-media" role="menuitem">Social Media</a></li>
+                    <li><a class="mega-link" href="services.html#email-marketing" role="menuitem">Email Marketing</a></li>
+                  </ul>
+                </div>
+                <div class="mega-col">
+                  <p class="mega-heading">Creative</p>
+                  <ul class="mega-list">
+                    <li><a class="mega-link" href="services.html#branding" role="menuitem">Branding</a></li>
+                    <li><a class="mega-link" href="services.html#content-writing" role="menuitem">Content Writing</a></li>
+                    <li><a class="mega-link" href="services.html#graphic-design" role="menuitem">Graphic Design</a></li>
+                    <li><a class="mega-link" href="services.html#videos" role="menuitem">Videos</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="mega-footer">
+                <p class="mega-footer-note"><strong>Not sure what you need?</strong> We'll help you find the right fit.</p>
+                <a class="mega-all-link" href="services.html">
+                  Explore all services
+                  <svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <path d="M1 7H13M8 2L13 7L8 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html" data-nav="contact.html">Contact</a>
+          </li>
+        </ul>
+        <div class="nav-cta">
+          <a class="btn btn-primary" href="contact.html">
+            Let's talk
+            <svg class="btn-arrow" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+              <path d="M1 7H13M8 2L13 7L8 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="menu-toggle-box" aria-hidden="true">
+          <span class="menu-toggle-line"></span>
+          <span class="menu-toggle-line"></span>
+          <span class="menu-toggle-line"></span>
+        </span>
+      </button>
+    </div>
+
+    <!-- Mobile navigation -->
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <div class="mobile-nav-inner">
+        <nav aria-label="Mobile navigation">
+          <ul class="mobile-nav-links">
+            <li class="mobile-nav-item">
+              <a class="mobile-nav-link" href="index.html">Home</a>
+            </li>
+            <li class="mobile-nav-item">
+              <a class="mobile-nav-link" href="about.html">About</a>
+            </li>
+            <li class="mobile-nav-item">
+              <button class="mobile-accordion-trigger" aria-expanded="false" aria-controls="mobile-services-panel" id="mobile-services-trigger">
+                Services
+                <svg class="nav-caret" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M2 4L6 8L10 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <div class="mobile-accordion-panel" id="mobile-services-panel" role="region" aria-labelledby="mobile-services-trigger">
+                <div class="mobile-mega-group">
+                  <p class="mobile-mega-heading">Design &amp; Development</p>
+                  <ul class="mobile-mega-list">
+                    <li><a class="mobile-mega-link" href="web-development.html">Web Development</a></li>
+                    <li><a class="mobile-mega-link" href="web-design.html">Web Design</a></li>
+                    <li><a class="mobile-mega-link" href="mobile-apps.html">Mobile Apps</a></li>
+                    <li><a class="mobile-mega-link" href="ecommerce.html">Ecommerce</a></li>
+                    <li><a class="mobile-mega-link" href="cms.html">CMS</a></li>
+                    <li><a class="mobile-mega-link" href="wordpress.html">WordPress</a></li>
+                    <li><a class="mobile-mega-link" href="website-management.html">Website Management</a></li>
+                  </ul>
+                </div>
+                <div class="mobile-mega-group">
+                  <p class="mobile-mega-heading">Digital Marketing</p>
+                  <ul class="mobile-mega-list">
+                    <li><a class="mobile-mega-link" href="services.html#digital-strategy">Digital Strategy</a></li>
+                    <li><a class="mobile-mega-link" href="services.html#seo">SEO</a></li>
+                    <li><a class="mobile-mega-link" href="services.html#analytics-growth">Analytics and Growth</a></li>
+                    <li><a class="mobile-mega-link" href="services.html#ppc">PPC</a></li>
+                    <li><a class="mobile-mega-link" href="services.html#social-media">Social Media</a></li>
+                    <li><a class="mobile-mega-link" href="services.html#email-marketing">Email Marketing</a></li>
+                  </ul>
+                </div>
+                <div class="mobile-mega-group">
+                  <p class="mobile-mega-heading">Creative</p>
+                  <ul class="mobile-mega-list">
+                    <li><a class="mobile-mega-link" href="services.html#branding">Branding</a></li>
+                    <li><a class="mobile-mega-link" href="services.html#content-writing">Content Writing</a></li>
+                    <li><a class="mobile-mega-link" href="services.html#graphic-design">Graphic Design</a></li>
+                    <li><a class="mobile-mega-link" href="services.html#videos">Videos</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="mobile-nav-item">
+              <a class="mobile-nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="mobile-nav-cta">
+          <a class="btn btn-primary" href="contact.html">Let's talk</a>
+        </div>
+        <div class="mobile-contact">
+          <p class="mobile-contact-label">Get in touch</p>
+          <a href="tel:01212710369">0121 271 0369</a>
+          <a href="mailto:info@e2ecybersolutions.com">info@e2ecybersolutions.com</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="page-main">
+    <div class="scroll-line-wrap" aria-hidden="true">
+      <svg class="scroll-line-svg scroll-line-page" viewBox="0 0 1440 1600" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#F26B1D"/>
+            <stop offset="55%" stop-color="#F26B1D"/>
+            <stop offset="100%" stop-color="#2FA36B"/>
+          </linearGradient>
+        </defs>
+        <path class="scroll-line-path-bg" d="M1260 40 C 1020 140, 980 300, 1180 420 C 1380 540, 1300 740, 1080 800 C 820 870, 720 1040, 940 1160 C 1140 1270, 1020 1440, 720 1560"/>
+        <path class="scroll-line-path" data-draw="scroll" d="M1260 40 C 1020 140, 980 300, 1180 420 C 1380 540, 1300 740, 1080 800 C 820 870, 720 1040, 940 1160 C 1140 1270, 1020 1440, 720 1560"/>
+      </svg>
+    </div>
+
+    <!-- 1. HERO -->
+    <section class="home-hero" id="hero">
+      <canvas class="hero-network" id="hero-network" aria-hidden="true"></canvas>
+      <div class="container home-hero-inner">
+        <div class="home-hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Birmingham, UK &mdash; Digital agency</p>
+          <h1 class="hero-title">Creative<br><span class="hero-title-accent">Chaos</span><span class="hero-title-period">.</span></h1>
+          <p class="hero-subheading">Disruptive ideas and strategic execution</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-large" href="contact.html">
+              Get started
+              <svg class="btn-arrow" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <path d="M1 7H13M8 2L13 7L8 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn-outline btn-large" href="#process">How we work</a>
+          </div>
+        </div>
+        <div class="home-hero-aside" aria-hidden="true">
+          <span class="hero-meta-line"></span>
+          <span class="hero-meta-label">Strategy &middot; Design &middot; Growth</span>
+        </div>
+      </div>
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Scroll to explore</span>
+        <span class="hero-scroll-bar"></span>
+      </div>
+    </section>
+
+    <!-- 2. INTRO -->
+    <section class="intro-section" id="intro">
+      <div class="container">
+        <div class="intro-grid">
+          <div class="intro-label-col">
+            <p class="section-label">Who we are</p>
+            <span class="intro-index" aria-hidden="true">01</span>
+          </div>
+          <div class="intro-copy-col">
+            <h2 class="intro-heading">We connect businesses with their audiences through <span class="text-green">digital products</span>, <span class="text-orange">conversion-focused design</span> and engaging content.</h2>
+            <div class="intro-footnote">
+              <p>A Birmingham agency bringing bold thinking and measured delivery together &mdash; from the first sketch to measurable growth.</p>
+              <a class="card-link" href="about.html">
+                More about us
+                <svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M1 7H13M8 2L13 7L8 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SIX SERVICES (varied bento grid) -->
+    <section class="home-services" id="services">
+      <div class="container">
+        <div class="home-services-header">
+          <div>
+            <p class="section-label">What we do</p>
+            <h2 class="section-heading">Six ways we make<br><span class="text-green">digital work harder.</span></h2>
+          </div>
+          <a class="btn btn-outline" href="services.html">All services &amp; capabilities</a>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-item bento-marketing">
+            <span class="bento-number" aria-hidden="true">01</span>
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 20H16L34 11V37L16 28H8V20Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M20 30L23 40H28L26 31" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M38 18C40 20 41 22 41 24C41 26 40 28 38 30" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M41 13C44 16 45 20 45 24C45 28 44 32 41 35" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="bento-body">
+              <h3>Marketing</h3>
+              <p>Campaigns built on insight, not guesswork. We put your brand in front of the people most likely to become customers, across every channel that matters.</p>
+              <a class="card-link" href="services.html#digital-strategy">Explore marketing</a>
+            </div>
+          </article>
+
+          <article class="bento-item bento-development">
+            <span class="bento-number" aria-hidden="true">02</span>
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M17 14L9 24L17 34" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M31 14L39 24L31 34" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M27 11L21 37" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="bento-body">
+              <h3>Development</h3>
+              <p>Fast, accessible, future-proof websites and digital products engineered to perform.</p>
+              <a class="card-link" href="web-development.html">Explore development</a>
+            </div>
+          </article>
+
+          <article class="bento-item bento-design">
+            <span class="bento-number" aria-hidden="true">03</span>
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="7" y="8" width="34" height="32" rx="3" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M7 17H41" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="12.5" cy="12.5" r="1.2" fill="currentColor"/>
+                <circle cx="17" cy="12.5" r="1.2" fill="currentColor"/>
+                <path d="M13 24H24V34H13V24Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M28 24H35M28 29H35M28 34H33" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="bento-body">
+              <h3>Web Design</h3>
+              <p>Distinctive interfaces that turn visitors into customers.</p>
+              <a class="card-link" href="web-design.html">Explore design</a>
+            </div>
+          </article>
+
+          <article class="bento-item bento-seo">
+            <span class="bento-number" aria-hidden="true">04</span>
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="21" cy="21" r="11" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M29 29L39 39" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M16 24V20M21 24V16M26 24V18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="bento-body">
+              <h3>SEO</h3>
+              <p>Be found by the right people, higher up.</p>
+              <a class="card-link" href="services.html#seo">Explore SEO</a>
+            </div>
+          </article>
+
+          <article class="bento-item bento-content">
+            <span class="bento-number" aria-hidden="true">05</span>
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M11 37L13 29L33 9L39 15L19 35L11 37Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M29 13L35 19" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M9 42H39" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="bento-body">
+              <h3>Content</h3>
+              <p>Words that inform, persuade and earn attention.</p>
+              <a class="card-link" href="services.html#content-writing">Explore content</a>
+            </div>
+          </article>
+
+          <article class="bento-item bento-branding">
+            <div class="bento-branding-text">
+              <span class="bento-number" aria-hidden="true">06</span>
+              <div class="bento-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M24 6L29 19L42 24L29 29L24 42L19 29L6 24L19 19L24 6Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                  <circle cx="24" cy="24" r="3" fill="currentColor"/>
+                </svg>
+              </div>
+              <div class="bento-body">
+                <h3>Branding</h3>
+                <p>Identities with a point of view &mdash; strategy, visual language and guidelines that make you unmistakable everywhere you show up.</p>
+                <a class="card-link" href="services.html#branding">Explore branding</a>
+              </div>
+            </div>
+            <div class="bento-branding-art" aria-hidden="true">
+              <span class="brand-art-circle brand-art-one"></span>
+              <span class="brand-art-circle brand-art-two"></span>
+              <span class="brand-art-word">e2e</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROCESS TIMELINE ON THE SCROLL LINE -->
+    <section class="process-section" id="process">
+      <div class="container">
+        <div class="process-header">
+          <p class="section-label">How we work</p>
+          <h2 class="section-heading">From first spark to<br><span class="text-green">lasting impact.</span></h2>
+          <p class="section-lead">Five connected stages, one clear thread. Every step builds on the last, so nothing gets lost between idea and launch.</p>
+        </div>
+
+        <div class="process-timeline">
+          <div class="process-spine" aria-hidden="true">
+            <svg viewBox="0 0 4 1000" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="processGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#F26B1D"/>
+                  <stop offset="100%" stop-color="#2FA36B"/>
+                </linearGradient>
+              </defs>
+              <path class="process-spine-bg" d="M2 0V1000"/>
+              <path class="scroll-line-path process-spine-path" data-draw="scroll" d="M2 0V1000"/>
+            </svg>
+          </div>
+
+          <ol class="process-list">
+            <li class="process-step">
+              <span class="process-node" aria-hidden="true">01</span>
+              <div class="process-card">
+                <span class="process-stage">Stage one</span>
+                <h3>Strategy</h3>
+                <p>We dig into your goals, audience and market to map a clear direction before a single pixel is placed.</p>
+              </div>
+            </li>
+            <li class="process-step process-step-right">
+              <span class="process-node" aria-hidden="true">02</span>
+              <div class="process-card">
+                <span class="process-stage">Stage two</span>
+                <h3>Design</h3>
+                <p>We shape concepts, layouts and visual systems that express your brand and guide users effortlessly.</p>
+              </div>
+            </li>
+            <li class="process-step">
+              <span class="process-node" aria-hidden="true">03</span>
+              <div class="process-card">
+                <span class="process-stage">Stage three</span>
+                <h3>Develop</h3>
+                <p>We build it clean, responsive and fast &mdash; tested across devices and ready for whatever comes next.</p>
+              </div>
+            </li>
+            <li class="process-step process-step-right">
+              <span class="process-node" aria-hidden="true">04</span>
+              <div class="process-card">
+                <span class="process-stage">Stage four</span>
+                <h3>Marketing</h3>
+                <p>We drive the right traffic with search, campaigns and analytics, then refine based on real performance.</p>
+              </div>
+            </li>
+            <li class="process-step">
+              <span class="process-node" aria-hidden="true">05</span>
+              <div class="process-card">
+                <span class="process-stage">Stage five</span>
+                <h3>Creative</h3>
+                <p>We keep your story fresh with compelling content, graphics and visuals that stay true to your identity.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CLOSING CALL TO ACTION -->
+    <section class="cta-band" id="get-started">
+      <div class="container">
+        <div class="cta-band-inner">
+          <div>
+            <p class="section-label">Ready when you are</p>
+            <h2>Let's get you started</h2>
+            <p>Tell us where you want to go. We'll bring the ideas, the craft and the plan to get you there.</p>
+          </div>
+          <div class="cta-band-actions">
+            <a class="btn btn-light btn-large" href="contact.html">
+              Get started
+              <svg class="btn-arrow" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <path d="M1 7H13M8 2L13 7L8 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn-outline-light btn-large" href="tel:01212710369">0121 271 0369</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-col-brand">
+          <a class="footer-brand" href="index.html" aria-label="e2e Cyber Solutions home">
+            <svg class="brand-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+              <path d="M10 14C10 10.6863 12.6863 8 16 8H34" stroke="#F3F8F6" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M10 24H30" stroke="#F47A35" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M10 34C10 37.3137 12.6863 40 16 40H34" stroke="#7DD4A8" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M10 14V34" stroke="#F3F8F6" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>
+            <span class="footer-brand-name">e2e <span>Cyber</span> Solutions</span>
+          </a>
+          <p class="footer-about">A digital-first web development, marketing and creative agency based in Birmingham. We build digital experiences that connect, convert and grow.</p>
+          <div class="footer-socials" aria-label="Social media">
+            <a class="social-link" href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.92 3.78-3.92 1.1 0 2.24.2 2.24.2v2.47H15.2c-1.24 0-1.63.78-1.63 1.58v1.88h2.78l-.44 2.91h-2.34V20A10 10 0 0 0 22 12.06Z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm11.5 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.linkedin.com/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6.5 8.5a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5ZM5 10h3v9H5v-9Zm5 0h2.88v1.23h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6V19h-3v-4.14c0-.99-.02-2.26-1.38-2.26-1.38 0-1.6 1.08-1.6 2.2V19h-3v-9Z"/></svg>
+            </a>
+            <a class="social-link" href="https://x.com/" aria-label="X" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col-title">Company</h3>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="index.html">Home</a></li>
+            <li><a class="footer-link" href="about.html">About</a></li>
+            <li><a class="footer-link" href="services.html">Services</a></li>
+            <li><a class="footer-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col-title">Services</h3>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="web-development.html">Web Development</a></li>
+            <li><a class="footer-link" href="web-design.html">Web Design</a></li>
+            <li><a class="footer-link" href="services.html#digital-strategy">Digital Strategy</a></li>
+            <li><a class="footer-link" href="services.html#seo">SEO</a></li>
+            <li><a class="footer-link" href="services.html#branding">Branding</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col-title">Get in touch</h3>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <span class="footer-contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.14 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <span class="footer-contact-label">Phone</span>
+                <a href="tel:01212710369">0121 271 0369</a>
+              </div>
+            </li>
+            <li class="footer-contact-item">
+              <span class="footer-contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 4H20V20H4V4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <span class="footer-contact-label">Email</span>
+                <a href="mailto:info@e2ecybersolutions.com">info@e2ecybersolutions.com</a>
+              </div>
+            </li>
+            <li class="footer-contact-item">
+              <span class="footer-contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.8"/></svg>
+              </span>
+              <div>
+                <span class="footer-contact-label">Office</span>
+                <address style="font-style:normal;">1204b Stratford Road,<br>Birmingham, B28 8HN</address>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 e2e Cyber Solutions. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="contact.html">Contact us</a>
+          <a href="services.html">Our services</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
