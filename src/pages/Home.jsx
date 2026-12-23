@@ -1,7 +1,6 @@
 import { useEffect } from 'react'
 import homeSections from '../data/homeSections.json'
 import Hero from '../components/Hero.jsx'
-import ServiceCard from '../components/ServiceCard.jsx'
 import ProcessTimeline from '../components/ProcessTimeline.jsx'
 import CTA from '../components/CTA.jsx'
 
@@ -24,14 +23,11 @@ export default function Home() {
     <>
       <Hero html={homeSections.hero} />
       <div dangerouslySetInnerHTML={{ __html: homeSections.intro }} />
-      <section className="home-services" id="services">
-        <div className="container">
-          <div dangerouslySetInnerHTML={{ __html: homeSections.servicesHeader }} />
-          <div className="bento-grid">
-            {homeSections.serviceCards.map((c, i) => <ServiceCard key={i} html={c} />)}
-          </div>
-        </div>
-      </section>
+      <div dangerouslySetInnerHTML={{ __html: homeSections.servicesFull }} />
+      <div dangerouslySetInnerHTML={{ __html: homeSections.stats }} />
+      <div dangerouslySetInnerHTML={{ __html: homeSections.why }} />
+      <div dangerouslySetInnerHTML={{ __html: homeSections.work }} />
+      <div dangerouslySetInnerHTML={{ __html: homeSections.faq }} />
       <ProcessTimeline html={homeSections.process} />
       <CTA html={homeSections.cta} />
     </>
